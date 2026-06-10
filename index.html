@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALOVITA — Yeni Koleksiyon</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="hd-logo">VALOVITA</div>
+    <nav class="hd-nav">
+      <a href="#" class="nav-link">KOLEKSİYON</a>
+      <a href="#" class="nav-link">HAKKIMIZDA</a>
+      <a href="#" class="nav-link">İLETİŞİM</a>
+    </nav>
+    <div class="hd-badge">YENİ KOLEKSİYON <span class="badge-dot">●</span></div>
+    <button class="hamburger" id="hamburger" aria-label="Menü">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile nav drawer -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <a href="#" class="drawer-link">KOLEKSİYON</a>
+    <a href="#" class="drawer-link">HAKKIMIZDA</a>
+    <a href="#" class="drawer-link">İLETİŞİM</a>
+  </div>
+
+  <!-- MAIN -->
+  <main class="main-wrap">
+
+    <!-- SOL: Galeri -->
+    <section class="col-left">
+
+      <div class="gallery" id="gallery">
+        <div class="gallery-meta">
+          <span class="counter" id="counter">01 / 04</span>
+        </div>
+        <div class="strip" id="strip"></div>
+        <button class="nav-arrow arr-prev" id="prevBtn" aria-label="Önceki">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <button class="nav-arrow arr-next" id="nextBtn" aria-label="Sonraki">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="benefits-bar">
+        <div class="benefit">
+          <div class="b-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 9.5c0-1.4 1.3-2.5 3-2.5s3 1.1 3 2.5c0 2-3 2.5-3 4.5m0 2.5h.01"/></svg>
+          </div>
+          <div class="b-text">
+            <strong>ÖN SİPARİŞE ÖZEL</strong>
+            <span>Ön siparişe özel %15 indirim fırsatı.</span>
+          </div>
+        </div>
+        <div class="benefit">
+          <div class="b-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 12v9H4v-9M22 7H2v5h20V7zM12 22V7m0 0a2 2 0 0 0-2-2H8a2 2 0 0 0 0 4h4zm0 0a2 2 0 0 1 2-2h2a2 2 0 0 1 0 4h-4z"/></svg>
+          </div>
+          <div class="b-text">
+            <strong>İLK ULAŞAN SEN OL</strong>
+            <span>Ürünlerimizden ilk sen haberdar ol.</span>
+          </div>
+        </div>
+        <div class="benefit">
+          <div class="b-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="b-text">
+            <strong>GÜVENLİ ALIŞVERİŞ</strong>
+            <span>Bilgileriniz bizimle güvende.</span>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SAĞ: 3-Kademeli Akış -->
+    <section class="col-right">
+
+      <div class="brand-block">
+        <span class="eyebrow">YENİ KOLEKSİYON</span>
+        <h1 class="headline">Işığı <em>yeniden</em><br>tanımlıyoruz.</h1>
+        <p class="subtext">Yeni koleksiyonumuzu ilk siz keşfedin.<br>Ön siparişe özel avantajlardan yararlanın.</p>
+      </div>
+
+      <div class="step-container" id="stepContainer">
+
+        <!-- ── STEP 1 ── -->
+        <div class="step step-1 active" id="step1">
+          <span class="form-section-label">ÖN SİPARİŞ FORMU</span>
+          <div class="step-body">
+            <h2 class="step-title">Ön Sipariş Listesine Katıl</h2>
+            <p class="step-sub">Yeni koleksiyonu herkesten önce keşfet.</p>
+          </div>
+          <button class="cta-btn" id="startBtn">
+            <span>Ön Sipariş Listesine Katıl</span>
+            <span class="cta-arrow">→</span>
+          </button>
+        </div>
+
+        <!-- ── STEP 2 ── -->
+        <div class="step step-2" id="step2">
+          <div class="step-top-nav">
+            <button class="back-btn" id="backBtn2">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 19l-7-7 7-7"/></svg>
+              Geri
+            </button>
+            <span class="form-section-label">ÜRÜN SEÇİN</span>
+          </div>
+          <div class="step-msg" id="step2Msg"></div>
+          <div class="mini-cards" id="miniCards"></div>
+          <div class="selected-tags-wrap">
+            <span class="sel-tags-label">Seçilenler:</span>
+            <div class="selected-tags" id="selectedTags">
+              <span class="no-sel-hint">Henüz ürün seçilmedi</span>
+            </div>
+          </div>
+          <button class="cta-btn" id="continueBtn" disabled>
+            <span>Devam Et</span>
+            <span class="cta-arrow">→</span>
+          </button>
+        </div>
+
+        <!-- ── STEP 3 ── -->
+        <div class="step step-3" id="step3">
+          <div class="step-top-nav">
+            <button class="back-btn" id="backBtn3">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 19l-7-7 7-7"/></svg>
+              Geri
+            </button>
+            <span class="form-section-label">BİLGİLERİNİZ</span>
+          </div>
+
+          <!-- Sipariş Özeti -->
+          <div class="order-summary" id="orderSummary">
+            <span class="summary-section-label">SİPARİŞ ÖZETİ</span>
+            <div class="summary-items" id="summaryItems"></div>
+          </div>
+
+          <!-- Form -->
+          <form id="preorderForm" novalidate>
+            <input type="hidden" id="selectedProductsInput" name="products" value="">
+
+            <div class="field">
+              <svg class="f-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="8" r="4"/>
+                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+              </svg>
+              <input type="text" name="name" id="nameInput" placeholder="Ad Soyad" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <svg class="f-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+              </svg>
+              <input type="email" name="email" id="emailInput" placeholder="E-posta" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <svg class="f-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/>
+              </svg>
+              <input type="tel" name="phone" id="phoneInput" placeholder="Telefon Numarası"
+                     inputmode="numeric" pattern="[0-9]*" autocomplete="tel" required>
+            </div>
+
+            <button type="submit" class="cta-btn" id="submitBtn">
+              <span>Ön Sipariş Formunu Gönder</span>
+              <span class="cta-arrow">→</span>
+            </button>
+
+            <div id="formMsg" class="form-msg" aria-live="polite"></div>
+          </form>
+
+          <p class="trust-text">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="12" height="12">
+              <rect x="5" y="11" width="14" height="10" rx="2"/>
+              <path d="M8 11V7a4 4 0 0 1 8 0v4"/>
+            </svg>
+            Bilgileriniz güvende
+          </p>
+        </div>
+
+        <!-- ── SUCCESS ── -->
+        <div class="step step-success" id="stepSuccess">
+          <div class="success-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="12" cy="12" r="9"/>
+              <path d="M8 12l3 3 5-5"/>
+            </svg>
+          </div>
+          <div class="success-body">
+            <h2 class="success-title">Talebiniz Alındı</h2>
+            <p class="success-text">Ön sipariş listeniz başarıyla oluşturuldu. Koleksiyon yayına alındığında sizinle iletişime geçeceğiz.</p>
+          </div>
+          <button class="cta-btn" id="resetBtn">
+            <span>Yeni Talep Oluştur</span>
+            <span class="cta-arrow">→</span>
+          </button>
+        </div>
+
+      </div><!-- /step-container -->
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span class="footer-copy">© 2024 VALOVITA. TÜM HAKLARI SAKLIDIR.</span>
+    <div class="footer-social">
+      <a href="#" class="soc-link">INSTAGRAM</a>
+      <span class="soc-sep">|</span>
+      <a href="#" class="soc-link">PINTEREST</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
